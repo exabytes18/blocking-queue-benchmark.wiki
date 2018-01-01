@@ -2,7 +2,7 @@ Passing data between threads via a BlockingQueue? Consider using a LinkedBlockin
 
 Additionally.. there's something strange going on with LinkedTransferQueue performance on EC2?
 
-###rMBP: Mac 10.8.2; i7-3720QM; 16gb; Oracle JDK 1.7.0_13
+### rMBP: Mac 10.8.2; i7-3720QM; 16gb; Oracle JDK 1.7.0_13
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 1}:   0.214s ->   4.672 MegaOps/sec
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 2}:   0.214s ->   4.676 MegaOps/sec
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 3}:   0.128s ->   7.825 MegaOps/sec
@@ -111,7 +111,7 @@ Additionally.. there's something strange going on with LinkedTransferQueue perfo
     LinkedBlockingDeque: {ops=   1000000, producers= 8, consumers= 8}:   0.091s ->  10.934 MegaOps/sec
     LinkedBlockingDeque: {ops=  10000000, producers= 8, consumers= 8}:   0.951s ->  10.521 MegaOps/sec
 
-###othello: Windows 7; two-way E5620; 32GB; Oracle JDK 1.7.0_13
+### othello: Windows 7; two-way E5620; 32GB; Oracle JDK 1.7.0_13
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 1}:   0.257s ->   3.897 MegaOps/sec
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 2}:   0.231s ->   4.322 MegaOps/sec
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 3}:   0.177s ->   5.638 MegaOps/sec
@@ -220,7 +220,7 @@ Additionally.. there's something strange going on with LinkedTransferQueue perfo
     LinkedBlockingDeque: {ops=   1000000, producers= 8, consumers= 8}:   0.129s ->   7.781 MegaOps/sec
     LinkedBlockingDeque: {ops=  10000000, producers= 8, consumers= 8}:   1.280s ->   7.810 MegaOps/sec
 
-###cc2.8xlarge: Amazon Linux; two-way E5-2670; 60.5GB; Oracle JDK 1.7.0_13
+### cc2.8xlarge: Amazon Linux; two-way E5-2670; 60.5GB; Oracle JDK 1.7.0_13
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 1}:   0.945s ->   1.058 MegaOps/sec
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 2}:   0.214s ->   4.663 MegaOps/sec
     LinkedBlockingQueue: {ops=   1000000, producers= 1, consumers= 3}:   0.189s ->   5.290 MegaOps/sec
